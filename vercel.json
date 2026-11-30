@@ -1,0 +1,20 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "pane.sapian.io" }],
+      "destination": "https://benjaminje123.wixstudio.com/pane"
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "praxis.sapian.io" }],
+      "destination": "https://benjaminje123.wixstudio.com/praxis"
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "summa.sapian.io" }],
+      "destination": "https://benjaminje123.wixstudio.com/sapian"
+    }
+  ]
+}
