@@ -1,6 +1,16 @@
 {
   "rewrites": [
     {
+      "source": "/workspace",
+      "has": [{ "type": "host", "value": "pane.sapian.io" }],
+      "destination": "paneeducation.vercel.app"
+    },
+    {
+      "source": "/workspace/:path+",
+      "has": [{ "type": "host", "value": "pane.sapian.io" }],
+      "destination": "paneeducation.vercel.app"
+    },
+    {
       "source": "/",
       "has": [{ "type": "host", "value": "pane.sapian.io" }],
       "destination": "https://benjaminje123.wixstudio.com/pane"
