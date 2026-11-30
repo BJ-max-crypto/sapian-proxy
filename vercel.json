@@ -3,12 +3,12 @@
     {
       "source": "/workspace",
       "has": [{ "type": "host", "value": "pane.sapian.io" }],
-      "destination": "paneeducation.vercel.app"
+      "destination": "https://paneeducation.vercel.app/workspace"
     },
     {
-      "source": "/workspace/:path+",
+      "source": "/workspace/:path*",
       "has": [{ "type": "host", "value": "pane.sapian.io" }],
-      "destination": "paneeducation.vercel.app"
+      "destination": "https://paneeducation.vercel.app/workspace/:path*"
     },
     {
       "source": "/",
