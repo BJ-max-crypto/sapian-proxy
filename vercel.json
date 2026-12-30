@@ -1,5 +1,7 @@
 {
   "rewrites": [
+    {"source": "/workspace", "has": [{"type": "host", "value": "simulate.sapian.io"}], "destination": "https://market-simulator-green.vercel.app/workspace"},
+    {"source": "/workspace/:path*", "has": [{"type": "host", "value": "simulate.sapian.io"}], "destination": "https://market-simulator-green.vercel.app/workspace/:path*"},
     {
       "source": "/workspace",
       "has": [{ "type": "host", "value": "pane.sapian.io" }],
